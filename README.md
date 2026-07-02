@@ -1,39 +1,39 @@
 # GitHub Portfolio
 
-A modern, professional GitHub portfolio homepage that automatically organizes repositories. Built with Next.js, Tailwind CSS, Framer Motion, and the GitHub API.
+A modern, interactive portfolio website that showcases GitHub projects, contributions, and activity with a beautiful animated UI. Built with Next.js and deployed on Vercel.
 
-## Features
+## Completion Progress
 
-- **Auto-categorization** of all GitHub repos into Full Stack, AI/ML, Web Dev, Python, College, and Mini Projects
-- **Featured Projects** section highlighting the best repos
-- **Search & Filter** by category and tech stack
-- **Project Cards** with glassmorphism UI, hover animations, gradient borders
-- **GitHub Contribution Heatmap**
-- **Animated particle background** and dark/light mode toggle
-- **Sections**: Hero (typing animation), About, Skills, Currently Learning, Analytics, Contact
-- **Analytics**: Most used languages, total stars, forks, commits
-- **Responsive** for desktop, tablet, and mobile
+![Progress](https://progress-bar.dev/90)
 
 ## Tech Stack
 
-- Next.js 16 (App Router)
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- GitHub REST & GraphQL APIs
-- Radix UI (Dialog)
+- **Next.js 16** with App Router and Turbopack
+- **React 19** with Server Components
+- **TypeScript** for type safety
+- **Tailwind CSS v4** for styling
+- **Framer Motion** for animations
+- **Radix UI** for accessible primitives (Dialog, Select, Tabs, Tooltip)
+- **lucide-react** for icons
 
-## Getting Started
+## Features Implemented
 
-```bash
-npm install
-npm run dev
-```
+- GitHub API integration to fetch repositories, stars, forks, and contribution data
+- Project showcase with categorized filtering (featured, repos)
+- Interactive contribution heatmap
+- Language statistics breakdown
+- Animated background effects
+- Dark/Light theme toggle with smooth transitions
+- Skeleton loading states for better UX
+- Fully responsive design
+- Contact section
 
-Open [http://localhost:3000](http://localhost:3000).
+## Future Scope
 
-## Deployment
-
-Deploy to Vercel with zero configuration:
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
+- Blog section with MDX support
+- Project search and filtering
+- Timeline view of contributions
+- GitHub activity feed integration
+- Dynamic OG image generation
+- PWA support
+- Multi-language i18n
