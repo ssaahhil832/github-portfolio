@@ -1,6 +1,6 @@
 import type { GitHubRepo, ContributionData, LanguageStats } from "@/types"
 
-const GITHUB_USERNAME = "ssaahhil832"
+const GITHUB_USERNAME = "ssahilkhan"
 
 export async function fetchRepos(): Promise<GitHubRepo[]> {
   const res = await fetch(
